@@ -1,0 +1,30 @@
+[
+    {
+        "tanggal": "2026-12-02",
+        "jenis": "Pemasukan",
+        "kategori": "uang bulanan",
+        "nominal": 300000.0,
+        "keterangan": "uang dari orang tua"
+    },
+    {
+        "tanggal": "2026-12-02",
+        "jenis": "Pemasukan",
+        "kategori": "makan",
+        "nominal": 20000.0,
+        "keterangan": "jajan"
+    },
+    {
+        "tanggal": "2026-12-30",
+        "jenis": "Pemasukan",
+        "kategori": "jajan",
+        "nominal": 20000.0,
+        "keterangan": "sempol"
+    },
+    {
+        "tanggal": "2026-12-02",
+        "jenis": "Pemasukan",
+        "kategori": "jajan",
+        "nominal": 25.0,
+        "keterangan": "cinta"
+    }
+]
